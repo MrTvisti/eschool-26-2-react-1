@@ -1,0 +1,11 @@
+.rowCards {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  margin: 1rem auto;
+}
+.card {
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 10px 10px #c4c4c4;
+}
