@@ -76,6 +76,7 @@
 }
 .quote {
   margin: 1rem 0;
+  width: 286px;
   border-top: 4px solid rgb(222, 182, 129);
   border-bottom: 4px solid rgb(222, 182, 129);
 }
