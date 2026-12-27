@@ -1,4 +1,4 @@
-const initialCards = [
+export const initialCards = [
   { id: 1, title: 'Понедельник', description: 'Первый день недели. Считается самым тяжёлым для начала рабочей недели.', color: "#ff6b6b" },
   { id: 2, title: 'Вторник', description: 'Второй день недели. Статистически самый продуктивный день.', color: "#ffa94d" },
   { id: 3, title: 'Среда', description: 'Третий день недели. Экватор рабочей недели — половина пути к выходным.', color: "#ffd43b" },

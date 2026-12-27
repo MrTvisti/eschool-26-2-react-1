@@ -3,7 +3,7 @@ function BookCard({book, onChange}) {
         <div className='card bookCard'>
             <h3>{book.title}</h3>
             <p>{book.author}</p>
-            <p>Стоимость: {book.price} руб.</p>
+            <p className="price bold">Стоимость: {book.price} руб.</p>
             <div className='bookControls'>
                 <p>Количество экземпляров: {book.qty}</p>
                 <button type='button' onClick={() => onChange({ qty: Math.max(0, book.qty - 1)})}>

@@ -1,3 +1,6 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
 .caption {
   display: flex;
   flex-direction: column;
@@ -13,6 +16,7 @@
 .rowCards {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   gap: 1rem;
   margin: 1rem auto;
 }
@@ -22,6 +26,7 @@
   gap: 0.5rem;
 }
 .card {
+  width: 250px;
   padding: 1rem;
   border-radius: 6px;
   box-shadow: 0 10px 10px #c4c4c4;
@@ -33,6 +38,9 @@
 }
 .field {
   margin: 1.5rem auto;
+}
+.price {
+  margin-top: 3rem;
 }
 .radio {
   margin: auto 1rem;
