@@ -5,6 +5,7 @@ import BookOrder from './components/Task2/BookOrder.jsx';
 import CardsControlled from './components/Task3/CardsControlled.jsx';
 import CardsUncontrolled from './components/Task3/CardsUncontrolled.jsx';
 import Timer from './components/Task4/Timer.jsx';
+import Quotes from './components/Task5/Quotes.jsx';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
       <CardsControlled />
       <CardsUncontrolled />
       <Timer />
+      <Quotes />
     </>
   );
 }

@@ -1,5 +1,5 @@
 import { useState, useRef} from 'react';
-import { initialCards} from '../../assets/cards.js';
+import { initialCards} from '../../assets/constants.js';
 import CardList from './CardList.jsx';
 
 export default function CardsUncontrolled() {

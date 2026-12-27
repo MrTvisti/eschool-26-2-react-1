@@ -8,3 +8,13 @@ export const initialCards = [
   { id: 7, title: 'Воскресенье', description: 'Седьмой день недели. День отдыха и восстановления сил.', color: "#f06595" },
   { id: 8, title: 'Восьмой день недели', description: 'Ещё не придуманный день недели.', color: "#a9e34b" },
 ];
+
+export const CATEGORIES = [
+    {value: '', label: 'Любая'},
+    {value: 'wisdom', label: 'Мудрость'},
+    {value: 'life', label: 'Жизнь' },
+    {value: 'love', label: 'Любовь' },
+    {value: 'humor', label: 'Юмор' },
+    {value: 'success', label: 'Успех' },
+    {value: 'happiness', label: 'Счастье' },
+];
