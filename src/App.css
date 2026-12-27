@@ -1,0 +1,86 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+.caption {
+  display: flex;
+  flex-direction: column;
+}
+.caption textarea {
+  margin-bottom: 1rem;
+  width: 250px;
+  min-width: 250px;
+  max-width: 500px;
+  min-height: 50px;
+  max-height: 200px;
+}
+.rowCards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem auto;
+}
+.bookControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.card {
+  width: 250px;
+  padding: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 10px 10px #c4c4c4;
+}
+.bookCard {
+  background-color: rgb(219, 249, 242);
+  border: 2px solid #dcdcdc;
+  border-left: 12px solid #653200;
+}
+.field {
+  margin: 1.5rem auto;
+}
+.price {
+  margin-top: 3rem;
+}
+.radio {
+  margin: auto 1rem;
+}
+.button {
+  margin-right: 1rem;
+}
+.inline {
+  display: flex;
+  gap: 10px;
+}
+.bold {
+  font-weight: bold;
+}
+.line {
+  width: 250px;
+  margin-left: 0;
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border: 2px solid #ababab;
+  outline: 4px solid #353180;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin: 2rem 0;
+}
+.timerActive {
+  background-color: #d4f7dc;
+}
+.quote {
+  margin: 1rem 0;
+  width: 286px;
+  border-top: 4px solid rgb(222, 182, 129);
+  border-bottom: 4px solid rgb(222, 182, 129);
+}
+.dayQuote {
+  background-color: rgb(161, 229, 159);
+  width: 85px;
+}
