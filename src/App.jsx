@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import Header from './components/Header.jsx'
-import Container from './components/Container.jsx'
-import BookOrder from './components/BookOrder.jsx'
+import Header from './components/Task1/Header.jsx'
+import Container from './components/Task1/Container.jsx'
+import BookOrder from './components/Task2/BookOrder.jsx'
 import './App.css'
 
 function App() {
