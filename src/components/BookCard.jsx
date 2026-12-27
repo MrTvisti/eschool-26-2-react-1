@@ -1,10 +1,10 @@
 function BookCard({book, onChange}) {
-    return(
+    return (
         <div className='card bookCard'>
             <h3>{book.title}</h3>
             <p>{book.author}</p>
             <p>Стоимость: {book.price} руб.</p>
-            <div className='rowCards'>
+            <div className='bookControls'>
                 <p>Количество экземпляров: {book.qty}</p>
                 <button type='button' onClick={() => onChange({ qty: Math.max(0, book.qty - 1)})}>
                     -
@@ -14,9 +14,10 @@ function BookCard({book, onChange}) {
                 </button>
             </div>
             <p>Тип книги:</p>
-            <label>
+            <label >
                 <input
                     type="radio"
+                    className="field radio"
                     name={`type-${book.id}`}
                     value="paper"
                     checked={book.type === "paper"}
@@ -27,6 +28,7 @@ function BookCard({book, onChange}) {
             <label>
                 <input
                     type="radio"
+                    className="field radio"
                     name={`type-${book.id}`}
                     value="ebook"
                     checked={book.type === "ebook"}

@@ -1,10 +1,11 @@
 function DeliveryOptions({delivery, onChange}) {
-    return(
+    return (
         <div>
             <p>Способ получения:</p>
             <label>
                 <input
                     type="radio"
+                    className="field radio"
                     name="delivery-method"
                     value='pickup'
                     checked={delivery.method === 'pickup'}
@@ -15,6 +16,7 @@ function DeliveryOptions({delivery, onChange}) {
             <label>
                 <input
                     type="radio"
+                    className="field radio"
                     name="delivery-method"
                     value='courier'
                     checked={delivery.method === 'courier'}

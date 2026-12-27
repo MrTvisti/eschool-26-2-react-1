@@ -1,8 +1,25 @@
+.caption {
+  display: flex;
+  flex-direction: column;
+}
+.caption textarea {
+  margin-bottom: 1rem;
+  width: 250px;
+  min-width: 250px;
+  max-width: 500px;
+  min-height: 50px;
+  max-height: 200px;
+}
 .rowCards {
   display: flex;
   flex-direction: row;
   gap: 1rem;
   margin: 1rem auto;
+}
+.bookControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 .card {
   padding: 1rem;
@@ -13,4 +30,24 @@
   background-color: rgb(219, 249, 242);
   border: 2px solid #dcdcdc;
   border-left: 12px solid #653200;
+}
+.field {
+  margin: 1.5rem auto;
+}
+.radio {
+  margin: auto 1rem;
+}
+.button {
+  margin-right: 1rem;
+}
+.inline {
+  display: flex;
+  gap: 10px;
+}
+.bold {
+  font-weight: bold;
+}
+.line {
+  width: 250px;
+  margin-left: 0;
 }

@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import BookCard from './BookCard.jsx';
 import DeliveryOptions from './DeliveryOptions.jsx';
-// import GiftSection from './GiftSection.jsx';
-// import OrderSummary from './OrderSummary.jsx';
+import GiftSection from './GiftSection.jsx';
+import OrderSummary from './OrderSummary.jsx';
 
 const initialBooks = [
   { id: 1, title: 'Дюна', author: 'Фрэнк Герберт', price: 900, qty: 0, type: 'paper', cover: 'soft' },
@@ -48,6 +48,7 @@ export default function BookOrder() {
 
     return (
         <>
+            <h1>Задание 2</h1>
             <div>
                 <div className="rowCards">
                     {books.map(book => (<BookCard 
@@ -57,21 +58,22 @@ export default function BookOrder() {
                         />))
                     }
                 </div>
-                {<DeliveryOptions 
+                <DeliveryOptions 
                     delivery={delivery}
                     onChange={updateDelivery}
-                />}
-                {/* {<GiftSection 
+                />
+                <GiftSection 
                     isGift={isGift}
                     giftNote={giftNote}
                     onChange={updateGift}
-                />}
-                {<OrderSummary 
+                />
+                <OrderSummary 
                     booksCount={booksCount}
                     total={total}
-                />} */}
+                />
             </div>
             <button type="button"
+                    className="button"
                     name="save" 
                     disabled={booksCount === 0 || sent} 
                     onClick={() => setSent(true)}
@@ -79,6 +81,7 @@ export default function BookOrder() {
                 Оформить заказ
             </button>
             <button type="button"
+                    className="button"
                     name="reset" 
                     onClick={() => {
                         setBooks(initialBooks.map(b => ({...b}))); // чтобы не выводил те же самые изменённые данные
@@ -90,7 +93,7 @@ export default function BookOrder() {
             >
                 Сбросить
             </button>
-            {sent && <pre>{JSON.stringify({ books, delivery, isGift, giftNote }, null, 2)}</pre>}
+            {sent && <pre>{JSON.stringify({ books, delivery, isGift, giftNote, booksCount, total }, null, 2)}</pre>}
         </>
     );
 }
