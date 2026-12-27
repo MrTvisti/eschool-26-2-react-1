@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Header from './components/Header.jsx'
 import Container from './components/Container.jsx'
+import BookOrder from './components/BookOrder.jsx'
 import './App.css'
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
     <>
       <Header />
       <Container />
+      <BookOrder />
     </>
   );
 }

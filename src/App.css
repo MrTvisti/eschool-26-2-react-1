@@ -9,3 +9,8 @@
   border-radius: 6px;
   box-shadow: 0 10px 10px #c4c4c4;
 }
+.bookCard {
+  background-color: rgb(219, 249, 242);
+  border: 2px solid #dcdcdc;
+  border-left: 12px solid #653200;
+}
